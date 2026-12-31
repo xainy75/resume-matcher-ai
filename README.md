@@ -23,7 +23,7 @@ A reproducible AI-powered resume matching system.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/xainy75/resume-matcher-ai
 cd resume-matcher-ai
 ```
 
